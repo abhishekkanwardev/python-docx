@@ -21,6 +21,8 @@ if TYPE_CHECKING:
     from docx.shared import Length
 
 
+import utils.transport
+import utils.session
 class Run(StoryChild):
     """Proxy object wrapping `<w:r>` element.
 

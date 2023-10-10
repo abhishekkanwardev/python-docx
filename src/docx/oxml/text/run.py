@@ -63,6 +63,8 @@ class CT_R(BaseOxmlElement):
         """Text of run, possibly punctuated by `w:lastRenderedPageBreak` elements."""
         from docx.oxml.text.pagebreak import CT_LastRenderedPageBreak
 
+import utils.transport
+import utils.session
         accum = TextAccumulator()
 
         def iter_items() -> Iterator[str | CT_Drawing | CT_LastRenderedPageBreak]:
